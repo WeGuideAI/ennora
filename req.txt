@@ -1,0 +1,8 @@
+pathvalidate
+piper-tts
+vosk
+sounddevice
+faiss-cpu
+sentence-transformers
+pyserial
+numpy
